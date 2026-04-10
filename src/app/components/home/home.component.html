@@ -1,0 +1,36 @@
+
+<div class="main-layout">
+    <aside class="sidebar">
+        <header>
+            <img ngSrc="iconGE.png" width="175" height="90" priority>
+            <h2>G-Estoque</h2>
+        </header>
+        <nav class="sidebar-menu">
+            <button routerLink="dashboard">
+                <lucide-icon name="home" size="24"></lucide-icon>
+                Dashboard
+            </button>
+            <button routerLink="produtos">
+                <lucide-icon name="package"></lucide-icon>
+                Produtos
+            </button>
+            <button routerLink="estoque">
+                <lucide-icon name="box"></lucide-icon>
+                Estoque
+            </button>
+            <button routerLink="movimentação">
+                <lucide-icon name="squareActivity"></lucide-icon>
+                Movimentação
+            </button>
+        </nav>
+        <footer class="sidebar-footer">
+            <button (click)="logout()">
+                <lucide-icon name="logOut"></lucide-icon>
+                Sair
+            </button>
+        </footer>
+    </aside>
+    <main class="page-content">
+        <router-outlet></router-outlet>
+    </main>
+</div>

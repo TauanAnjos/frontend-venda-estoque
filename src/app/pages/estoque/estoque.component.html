@@ -1,0 +1,24 @@
+<div class="container-estoque">
+    <header class="header-pagina">
+        <h2>Estoque</h2>
+    </header>
+    <section class="card-listagem">
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nome</th>
+                    <th>Quantidade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let item of estoque">
+                    <td>{{ item.id }}</td>
+                    <td>{{ item.nome }}</td>
+                    <td>{{ item.quantidade }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</div>

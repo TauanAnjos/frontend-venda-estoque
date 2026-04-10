@@ -1,0 +1,100 @@
+@use '../../../variables-styles.scss' as vars;
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 88vh;
+    background: vars.$gradient-card;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    margin: 6px 6px;
+    padding: 15px;
+    nav {
+        flex: 1;
+    }
+    header {
+        display: flex;
+        flex-direction: row;
+        img {
+            margin-left: -50px;
+        }
+        h2{
+            margin-left: -50px;
+            margin-top: 30px;
+            white-space: nowrap;
+            margin-bottom: 20px;
+            background: vars.$gradient-text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    }
+
+}
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    margin: 5px;
+    margin-top: 60px;
+    button {
+        margin-bottom: 20px;
+        background: vars.$gradient-text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        border: none;
+        font-weight: bold;
+        font-size: 1em;
+        text-align: left;
+        transition: all 0.2s ease;
+        color: white;
+        ::ng-deep lucide-icon {
+            margin-top: 2px;
+            stroke-width: 2px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    }
+    button:hover {
+        transform: translateY(-1.5px);
+        background-color: rgba(255,255,255,0.05);
+        transform: scale(1.02);
+    }
+}
+.sidebar-footer {
+        button {
+        margin-bottom: 20px;
+        background: vars.$gradient-text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        border: none;
+        font-weight: bold;
+        font-size: 1em;
+        text-align: left;
+        transition: all 0.1s ease;
+        color: white;
+        ::ng-deep lucide-icon {
+            margin-top: 2px;
+            stroke-width: 2px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+    }
+    button:hover {
+        transform: translateY(-1.5px);
+        transform: scale(1.02);
+    }
+}
+.main-layout {
+    display: flex;   /* ISSO coloca a sidebar e o conteúdo lado a lado */
+    width: 100%;
+    height: 100vh;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.page-content {
+    flex: 1;         /* ISSO faz o conteúdo ocupar o resto da largura */
+    padding-left: 20px;
+}

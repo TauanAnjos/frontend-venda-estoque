@@ -1,0 +1,23 @@
+//Layout login
+//cores gradient main
+$main-gradient-start: #999999;
+$main-gradient-end: #1E1E1E;
+
+//cores gradient card
+$card-gradient-start: #1E1E1E;
+$card-gradient-end: #0D0202;
+
+//cores gradient text
+$text-gradiente-start: #FFFFFF;
+$text-gradiente-end: #58534F;
+
+//cores gradient bottom
+$btn-gradient-start: #1E1E1E;
+$btn-gradient-end: #737373;
+
+//gradientes
+
+$gradient-main: linear-gradient(180deg, $main-gradient-start, $main-gradient-end);
+$gradient-card: linear-gradient(180deg, $card-gradient-start, $card-gradient-end);
+$gradient-text: linear-gradient(135deg, $text-gradiente-start, $text-gradiente-end);
+$gradient-btn: linear-gradient(120deg, $btn-gradient-start, $btn-gradient-end);

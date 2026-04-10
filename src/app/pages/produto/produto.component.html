@@ -1,0 +1,24 @@
+<div class="container-produto">
+    <header class="header-pagina">
+        <h2>Produtos</h2>
+    </header>
+    <section class="card-listagem">
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nome</th>
+                    <th>Valor Atual</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let produto of produtos">
+                    <td>{{ produto.id }}</td>
+                    <td>{{ produto.nome }}</td>
+                    <td>{{ produto.valorAtual }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</div>

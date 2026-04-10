@@ -1,0 +1,59 @@
+@use '../../../variables-styles.scss' as vars;
+.container-estoque {
+    display: flex;
+    flex-direction: column;
+}
+.header-pagina {
+    display: flex;
+    flex-direction: column;
+    height: 88vh;
+    background: vars.$gradient-card;
+    border-radius: 15px;
+    height: 85px;
+    margin-top: 10px;
+    h2 {
+        background: vars.$gradient-text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        padding: 7px;
+    }
+}
+.card-listagem {
+    background: vars.$gradient-card;
+    height: 75vh;
+    margin-top: 8px;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+
+    table {
+        width: 100%;
+        border-collapse: separate; /* Permite espaçamento entre as linhas */
+        border-spacing: 0 10px;    /* Cria o espaço vertical entre os "cards" brancos */
+        color: #faf8f8;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+        tbody tr {
+            background-color: #faf8f8;
+            text-align: left;
+            padding: 12px 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            td {
+                color: #333;
+                padding: 15px 20px;
+                // Arredonda apenas as pontas da linha (primeira e última célula)
+                &:first-child {
+                    border-radius: 10px 0 0 10px;
+                }
+                &:last-child {
+                    border-radius: 0 10px 10px 0;
+                }
+            }
+        }
+        th, td {
+            text-align: left;
+            padding: 15px 20px;
+        }
+    }
+
+}
